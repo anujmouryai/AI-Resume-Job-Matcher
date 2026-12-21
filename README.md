@@ -94,3 +94,26 @@ Without Gemini, the app uses a transparent keyword/skills comparison against a c
 - `frontend/` React + Vite user interface
 - `backend/` Express API and optional Gemini/MongoDB integration
 - `package.json` root development orchestration scripts
+
+## Project Development & Team
+
+This project was developed as a collaborative college project at Invertis University, with Anuj Mourya taking a leading role in application development.
+
+### Anuj Mourya — Lead Developer
+
+- Led the development of the AI-powered Resume-to-Job Description Matching System.
+- Played a major role in frontend and backend development.
+- Integrated APIs for AI-powered resume analysis.
+- Worked on frontend and backend integration.
+- Performed application testing, debugging, and troubleshooting.
+- Contributed to improving application functionality and user experience.
+
+### Team Member
+
+- Tanu Kashyap — Development Contributor
+
+### Repository Credits
+
+The original team project was uploaded by Tanu Kashyap. This repository represents my portfolio version of our collaborative project.
+
+Original Repository: https://github.com/tanukashyap07/AI-Resume-Job-Matcher
