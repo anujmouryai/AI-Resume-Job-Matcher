@@ -107,10 +107,12 @@ This project was developed as a collaborative college project at Invertis Univer
 - Worked on frontend and backend integration.
 - Performed application testing, debugging, and troubleshooting.
 - Contributed to improving application functionality and user experience.
+### Tanu Kashyap — Development Contributor
 
-### Team Member
-
-- Tanu Kashyap — Development Contributor
+- Contributed to frontend and backend development.
+- Assisted in implementing application features.
+- Collaborated on application development and integration.
+- Managed the original GitHub repository and uploaded the project source code.
 
 ### Repository Credits
 
